@@ -2,8 +2,9 @@
 
 ## GoTo: [YouTube Channel](https://www.youtube.com/channel/UCCUbSJ84BwGbmpHV_Haw3PQ)
 ### FLL17-18 Hydrodynamics
+[![](http://img.youtube.com/vi/yFIrrlKWTKE/0.jpg)](http://www.youtube.com/watch?v=yFIrrlKWTKE "FLL17-18 hydrodynamics 1 By Tiger D")
 https://youtu.be/yFIrrlKWTKE
-<iframe width="560" height="315" src="https://www.youtube.com/embed/yFIrrlKWTKE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 
 ### FLL17-18 Hydrodynamics
 https://youtu.be/gNpBM8eEvh4
@@ -13,5 +14,4 @@ https://youtu.be/gNpBM8eEvh4
 
 ### FLL17-18 M07 20.
 [![](http://img.youtube.com/vi/FsxIPQa-vFU/0.jpg)](http://www.youtube.com/watch?v=FsxIPQa-vFU "FLL17-18 M07 20. By Tiger D")
-
 
